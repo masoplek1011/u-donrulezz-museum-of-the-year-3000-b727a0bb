@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LABEL =
-  "Elevator door-close button, c. 2025. Passengers pressed it 4.3 times per ride, certain it hurried the doors. It did not.";
+  "Parking ticket machine, c. 2024. Curators assumed it was a confession booth for small sins; receipts were penance slips.";
 
 function fail(message: string): never {
   process.stderr.write(`error: ${message}\n`);

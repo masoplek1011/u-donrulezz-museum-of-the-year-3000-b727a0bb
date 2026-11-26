@@ -10,11 +10,11 @@ object from today.
 
 ## The label
 
-> Elevator door-close button, c. 2025. Passengers pressed it 4.3 times per ride, certain it hurried the doors. It did not.
+> Parking ticket machine, c. 2024. Curators assumed it was a confession booth for small sins; receipts were penance slips.
 
-The joke is the misreading: future curators take the button at face value — a device
-people hammered several times per ride, convinced each press hurried the doors — and
-report, with total confidence, that it did nothing of the sort.
+The joke is the misreading: future curators take the machine at face value — a
+booth where people fed it coins and received slips of paper — and conclude it was
+where citizens confessed their small sins and collected their penance.
 
 ## How it works
 
